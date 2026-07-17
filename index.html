@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Packing Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>☁️ Weather & Packing Planner</h1>
+
+        <div class="search-bar">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search for a city... (e.g., London)">
+
+            <button id="searchButton">
+                Search
+            </button>
+            <button id="unitToggle">°F</button>
+        </div>
+
+        <div class="cards">
+
+            <div class="weather-card">
+
+                <h2>Current Weather Card</h2>
+
+                <p id="cityName">City: New York</p>
+
+                <p id="temperature">Temp: 42°F / 5.5°C</p>
+
+                <p id="status">Status: <img id="weatherIcon" alt="Weather Icon"><span id="weatherStatus">Clear</span></p>
+
+                <p id="humidity">Humidity: 85%</p>
+
+                <p id="windSpeed">Wind Speed</p>
+
+            </div>
+
+            <div class="packing-card">
+
+                <h2>Packing Recommendations Card</h2>
+
+                <p id="weatherCondition">
+                    Weather Condition: Rainy & Cold
+                </p>
+
+                <p>Suggested Items:</p>
+
+            <ul id="itemList">
+                <li>Umbrella</li>
+                <li>Warm Jacket</li>
+                <li>Waterproof Boots</li>
+            </ul>
+
+            </div>
+
+        </div>
+
+        <h2>3-Day Extended Forecast</h2>
+        <div class="forecast-container">
+            <div class="forecast-card">
+                <h3 id="day1">Tomorrow</h3>
+
+                <p class="forecast-status">
+                    <img id="forecastIcon1" alt="Forecast Icon">
+                    <span id="forecast1">Forecast</span>
+                </p>
+
+                <p id="minTemp1">Min:</p>
+                <p id="maxTemp1">Max:</p>
+            </div>
+
+            <div class="forecast-card">
+
+                <h3 id="day2">Day After</h3>
+
+                <p class="forecast-status">
+                    <img id="forecastIcon2" alt="Forecast Icon">
+                    <span id="forecast2">Forecast</span>
+                </p>
+
+                <p id="minTemp2">Min: 40°F</p>
+
+                <p id="maxTemp2">Max: 55°F</p>
+
+            </div>
+
+            <div class="forecast-card">
+
+                <h3 id="day3">Day 3</h3>
+
+                <p class="forecast-status">
+                    <img id="forecastIcon3" alt="Forecast Icon">
+                    <span id="forecast3">Forecast</span>
+                </p>
+
+                <p id="minTemp3">Min: 42°F</p>
+
+                <p id="maxTemp3">Max: 52°F</p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

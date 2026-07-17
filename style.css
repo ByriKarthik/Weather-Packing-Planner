@@ -1,0 +1,135 @@
+:root{
+    --bg-color: #f2f2f2;
+    --card-color: white;
+    --accent-color: #4CAF50;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    padding: 20px;
+}
+
+.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-bar{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-bar input{
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.search-bar button{
+    padding: 10px 20px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#status{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#weatherIcon{
+    width: 30px;
+    height: 30px;
+}
+
+.weather-card,
+.packing-card{
+    background-color: var(--card-color);
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 48%;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.extended-forecast{
+    background-color: var(--card-color);
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+.forecast-container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.forecast-card{
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+.forecast-status{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.forecast-status img{
+    width: 35px;
+    height: 35px;
+}
+
+.forecast-status span{
+    font-size: 18px;
+}
+
+@media(max-width:768px){
+
+    .search-bar{
+        flex-direction: column;
+    }
+
+    .cards{
+        flex-direction: column;
+    }
+
+    .weather-card,
+    .packing-card{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .forecast-container{
+        flex-direction: column;
+    }
+
+    .forecast-card{
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+}
